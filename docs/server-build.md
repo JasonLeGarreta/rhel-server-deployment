@@ -118,12 +118,60 @@ validated using DNF and RPM package management tools.
 ![Package Management](../screenshots/03-package-management.png)
 
 
-## 6. Deployment Objectives
+## 6. User and Group Administration
+
+Implemented role-based access control using Linux user
+accounts, supplementary groups, directory ownership,
+and filesystem permissions.
+
+### User and Group Configuration
+
+| User | Group | Role |
+|---|---|---|
+| sysadmin | itadmins | System administrator |
+| developer | appdevelopers | Application developer |
+| auditor | auditors | Read-only auditor |
+
+### Directory Permissions
+
+| Directory | Group | Mode |
+|---|---|---|
+| /srv/admin | itadmins | 2770 |
+| /srv/application | appdevelopers | 2770 |
+| /srv/audit | auditors | 2750 |
+
+The setgid bit was configured to ensure newly created
+files inherit the appropriate directory group.
+
+### Verification Results
+
+- User accounts and group memberships verified.
+- Directory ownership and permissions verified.
+- Authorized file creation successful.
+- Auditor write access correctly denied.
+- Unauthorized directory access correctly denied.
+- Group ownership inheritance verified.
+
+These configurations demonstrate the principle of
+least privilege by restricting access according to
+assigned business roles.
+
+### Verification Evidence
+
+![User Administration](../screenshots/04-user-administration.png)
+
+![Directory Permissions](../screenshots/04b-directory-permissions.png)
+
+![Access Verification](../screenshots/04c-access-verification.png)
+ 
+
+
+## 7. Deployment Objectives
 
 - [x] Initial system assessment
 - [x] Hostname and network configuration
 - [x] Package and repository management
-- [ ] User and group administration
+- [x] User and group administration
 - [ ] Administrative access configuration
 - [ ] Storage and persistent mount validation
 - [ ] Apache web server deployment
@@ -131,6 +179,6 @@ validated using DNF and RPM package management tools.
 - [ ] Service troubleshooting
 - [ ] Final system verification
 
-## 7. Project Status
+## 8. Project Status
 
 In Progress

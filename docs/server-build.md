@@ -60,11 +60,69 @@ df -h
 - No immediate storage capacity concerns identified.
 - No immediate memory pressure observed.
 
-## 4. Deployment Objectives
+
+## 4. Network Configuration and Verification
+
+The existing network configuration was assessed and
+validated using NetworkManager and Linux networking tools.
+
+### Network Configuration
+
+| Component | Configuration |
+|---|---|
+| Hostname | serverb |
+| Primary Interface | enp0s3 |
+| Primary IPv4 | 10.0.2.15/24 |
+| Secondary Interface | enp0s8 |
+| Secondary IPv4 | 192.168.56.104/24 |
+| Default Gateway | 10.0.2.2 |
+| Network Manager | NetworkManager |
+
+### Verification Results
+
+- Both Ethernet interfaces are operational.
+- Default gateway connectivity verified.
+- External network connectivity verified.
+- DNS name resolution verified.
+- All ping tests completed with 0% packet loss.
+- Existing network configuration required no changes.
+
+### Verification Evidence
+
+![Network Verification](../screenshots/02-network-configuration.png)
+
+
+
+## 5. Package and Repository Management
+
+The server's software repositories were assessed and
+validated using DNF and RPM package management tools.
+
+### Enabled Repositories
+
+- Rocky Linux 10 - BaseOS
+- Rocky Linux 10 - AppStream
+- Rocky Linux 10 - Extras
+
+### Verification Results
+
+- Repository metadata successfully refreshed.
+- Package information successfully retrieved.
+- Apache HTTP Server installation verified.
+- Installed release: 2.4.63-4.el10_1.3
+- Available release: 2.4.63-13.el10_3.9
+- Available Apache update identified for deployment.
+
+### Verification Evidence
+
+![Package Management](../screenshots/03-package-management.png)
+
+
+## 6. Deployment Objectives
 
 - [x] Initial system assessment
-- [ ] Hostname and network configuration
-- [ ] Package and repository management
+- [x] Hostname and network configuration
+- [x] Package and repository management
 - [ ] User and group administration
 - [ ] Administrative access configuration
 - [ ] Storage and persistent mount validation
@@ -73,6 +131,6 @@ df -h
 - [ ] Service troubleshooting
 - [ ] Final system verification
 
-## 5. Project Status
+## 7. Project Status
 
 In Progress

@@ -1,10 +1,12 @@
-# RHEL Server Deployment and Administration
 
-**Status:** In Progress  
-**Project Type:** Linux System Administration Home Lab  
-**Platform:** Red Hat Enterprise Linux (RHEL)  
-**Virtualization:** VirtualBox  
+# Enterprise Linux Server Deployment and Administration
+
+**Status:** In Progress
+**Project Type:** Linux System Administration Home Lab
+**Platform:** Rocky Linux 10.1 (RHEL-compatible)
+**Virtualization:** Oracle VirtualBox
 **Certification:** Red Hat Certified System Administrator (RHCSA)
+
 
 ## Project Overview
 

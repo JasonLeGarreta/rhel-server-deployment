@@ -162,23 +162,47 @@ assigned business roles.
 
 ![Directory Permissions](../screenshots/04b-directory-permissions.png)
 
-![Access Verification](../screenshots/04c-access-verification.png)
+![Access Verification](../screenshots/04c-access-verification.png)  ## 
+
+
+7. Administrative Access and SSH Security
+
+Implemented secure remote administration and role-based administrative access.
+
+### Configuration
+
+- Configured group-based sudo privileges for the `itadmins` group.
+- Validated sudoers configuration using `visudo`.
+- Restricted administrative privileges for developer and auditor accounts.
+- Configured Ed25519 SSH key-based authentication.
+- Applied appropriate file permissions, ownership, and SELinux contexts.
+- Disabled direct root SSH login.
+- Disabled password and keyboard-interactive SSH authentication.
+
+### Verification
+
+- Validated and reloaded the SSH configuration.
+- Confirmed the SSH service was active.
+- Successfully established a remote connection from Windows PowerShell.
+- Verified administrative privilege escalation using `sudo whoami`.
+
+**Status: Complete** 
  
 
 
-## 7. Deployment Objectives
+## 8. Deployment Objectives
 
 - [x] Initial system assessment
 - [x] Hostname and network configuration
 - [x] Package and repository management
 - [x] User and group administration
-- [ ] Administrative access configuration
+- [x] Administrative access configuration
 - [ ] Storage and persistent mount validation
 - [ ] Apache web server deployment
 - [ ] Firewall and SELinux configuration
 - [ ] Service troubleshooting
 - [ ] Final system verification
 
-## 8. Project Status
+## 9. Project Status
 
 In Progress

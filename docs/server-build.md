@@ -258,7 +258,36 @@ Deployed an Apache HTTP server on Rocky Linux.
 **Status: Complete**
 
 
-## 10. Deployment Objectives
+## 10. Firewall and SELinux Configuration
+
+Verified network access and SELinux security controls
+for the Apache web server.
+
+### Configuration and Verification
+
+- Confirmed firewalld was active.
+- Verified HTTP access in the public firewall zone.
+- Confirmed the HTTP firewall rule was permanent.
+- Verified SELinux was operating in enforcing mode.
+- Confirmed the httpd_sys_content_t security context.
+- Successfully accessed the web server from Windows.
+
+### Screenshot Evidence
+
+**Firewall and SELinux Verification**
+
+![Security Verification](../screenshots/08-firewall-selinux.png)
+
+**Remote Web Server Access**
+
+![Remote Web Access](../screenshots/08b-remote-web-access.png)
+
+**Status: Complete**
+
+
+
+
+## 11. Deployment Objectives
 
 - [x] Initial system assessment
 - [x] Hostname and network configuration
@@ -267,10 +296,10 @@ Deployed an Apache HTTP server on Rocky Linux.
 - [x] Administrative access configuration
 - [x] Storage and persistent mount validation
 - [x] Apache web server deployment
-- [ ] Firewall and SELinux configuration
+- [x] Firewall and SELinux configuration
 - [ ] Service troubleshooting
 - [ ] Final system verification
 
-## 11. Project Status
+## 12. Project Status
 
 In Progress

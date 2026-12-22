@@ -223,10 +223,42 @@ Logical Volume Manager (LVM).
 
 ![Storage Configuration](../screenshots/06-storage-configuration.png)
 
+**Status: Complete** 
+
+
+## 9. Web Server Deployment
+
+Deployed an Apache HTTP server on Rocky Linux.
+
+### Configuration
+
+- Installed the Apache HTTP server package.
+- Enabled the service to start automatically at boot.
+- Configured the ServerName directive.
+- Created a custom HTML landing page.
+
+### Troubleshooting
+
+- Identified an HTTP 403 Forbidden error.
+- Reviewed Apache error logs and file permissions.
+- Corrected index.html permissions from 640 to 644.
+- Resolved the issue without disabling SELinux.
+
+### Verification
+
+- Validated Apache configuration syntax.
+- Confirmed the service was enabled and active.
+- Verified HTTP port 80 was listening.
+- Confirmed successful local HTTP access using curl.
+
+### Screenshot Evidence
+
+![Web Server Deployment](../screenshots/07-web-server-deployment.png)
+
 **Status: Complete**
 
 
-## 9. Deployment Objectives
+## 10. Deployment Objectives
 
 - [x] Initial system assessment
 - [x] Hostname and network configuration
@@ -234,11 +266,11 @@ Logical Volume Manager (LVM).
 - [x] User and group administration
 - [x] Administrative access configuration
 - [x] Storage and persistent mount validation
-- [ ] Apache web server deployment
+- [x] Apache web server deployment
 - [ ] Firewall and SELinux configuration
 - [ ] Service troubleshooting
 - [ ] Final system verification
 
-## 10. Project Status
+## 11. Project Status
 
 In Progress

@@ -318,12 +318,41 @@ encountered during server deployment.
 - Verification: Confirmed successful local and remote
   HTTP access while maintaining SELinux enforcement.
 
+**Status: Complete**  
+
+
+## 12. Final System Verification
+
+Completed final operational verification of the
+enterprise Linux server deployment.
+
+### Verification Results
+
+- Operating system: Rocky Linux 10.1.
+- SSH, Apache, and firewalld active and enabled.
+- SELinux operating in enforcing mode.
+- Application storage successfully mounted.
+- Permanent HTTP firewall access verified.
+- HTTP response status: 200 OK.
+- Zero failed systemd services.
+
+### Final Issue Resolution
+
+Identified a kdump service failure caused by
+unreserved crash kernel memory. Disabled kdump
+because crash-dump collection was outside the
+scope of this lab deployment.
+
+### Screenshot Evidence
+
+![Final System Verification](../screenshots/10-final-system-verification.png)
+
 **Status: Complete**
 
 
 
 
-## 12. Deployment Objectives
+## 13. Deployment Objectives
 
 - [x] Initial system assessment
 - [x] Hostname and network configuration
@@ -334,8 +363,11 @@ encountered during server deployment.
 - [x] Apache web server deployment
 - [x] Firewall and SELinux configuration
 - [x] Service troubleshooting
-- [ ] Final system verification
+- [x] Final system verification
 
-## 13. Project Status
+## 14. Project Status
 
-In Progress
+**Status: Complete**
+
+All deployment objectives have been completed
+and verified successfully.

@@ -186,6 +186,16 @@ Implemented secure remote administration and role-based administrative access.
 - Successfully established a remote connection from Windows PowerShell.
 - Verified administrative privilege escalation using `sudo whoami`.
 
+### Screenshot Evidence
+
+**SSH Security Configuration**
+
+![SSH Security](../screenshots/05-ssh-security.png)
+
+**Remote SSH and Sudo Verification**
+
+![SSH Verification](../screenshots/05b-ssh-verification.png).  
+
 **Status: Complete** 
  
 

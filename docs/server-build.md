@@ -282,12 +282,48 @@ for the Apache web server.
 
 ![Remote Web Access](../screenshots/08b-remote-web-access.png)
 
+**Status: Complete** 
+
+
+## 11. Troubleshooting and Issue Resolution
+
+Identified, diagnosed, and resolved technical issues
+encountered during server deployment.
+
+### Incident 1: SSH Authentication Timeout
+
+- Issue: Initial SCP connection timed out.
+- Diagnosis: Reviewed SSH service logs using journalctl.
+- Resolution: Retried authentication within the
+  configured login grace period.
+- Verification: Successfully transferred the public key
+  and established key-based SSH access.
+
+### Incident 2: Apache ServerName Warning
+
+- Issue: Apache could not determine its fully
+  qualified domain name.
+- Resolution: Configured the ServerName directive
+  in /etc/httpd/conf.d/servername.conf.
+- Verification: Apache configuration returned Syntax OK.
+
+### Incident 3: HTTP 403 Forbidden
+
+- Issue: Apache denied access to the custom webpage.
+- Diagnosis: Reviewed Apache error logs, file
+  permissions, and SELinux contexts.
+- Root Cause: index.html permissions were set to 640,
+  preventing Apache from reading the file.
+- Resolution: Corrected file permissions to 644.
+- Verification: Confirmed successful local and remote
+  HTTP access while maintaining SELinux enforcement.
+
 **Status: Complete**
 
 
 
 
-## 11. Deployment Objectives
+## 12. Deployment Objectives
 
 - [x] Initial system assessment
 - [x] Hostname and network configuration
@@ -297,9 +333,9 @@ for the Apache web server.
 - [x] Storage and persistent mount validation
 - [x] Apache web server deployment
 - [x] Firewall and SELinux configuration
-- [ ] Service troubleshooting
+- [x] Service troubleshooting
 - [ ] Final system verification
 
-## 12. Project Status
+## 13. Project Status
 
 In Progress

@@ -1,7 +1,7 @@
 
 # Enterprise Linux Server Deployment and Administration
 
-**Status:** In Progress
+**Status:** Complete
 **Project Type:** Linux System Administration Home Lab
 **Platform:** Rocky Linux 10.1 (RHEL-compatible)
 **Virtualization:** Oracle VirtualBox
@@ -59,24 +59,35 @@ I am responsible for deploying, configuring, securing, and validating the server
 
 ## Implementation and Verification
 
-Each completed objective will include:
-
-- Configuration steps and commands.
-- Relevant configuration files.
-- Verification commands and results.
-- Screenshots demonstrating successful implementation.
-- Troubleshooting notes where applicable.
+- Completed all 10 deployment phases.
+- Documented configurations and verification results.
+- Captured screenshots of successful implementation.
+- Documented troubleshooting and issue resolution.
+- Verified the system health-check script.
 
 ## Skills Demonstrated
 
-Red Hat Enterprise Linux, Linux System Administration, Bash, SSH, DNF, User and Group Management, LVM, Filesystems, Apache, SELinux, firewalld, systemd, and Linux Troubleshooting.
+Linux System Administration, Rocky Linux, Bash, SSH,
+DNF, User and Group Management, LVM, XFS, Apache,
+SELinux, firewalld, systemd, and Linux Troubleshooting.
 
 ## Project Structure
 
-Documentation, scripts, configuration examples, and verification evidence will be organized within this repository as the project develops.
+- [Server Build Documentation](docs/server-build.md)
+- [Verification Screenshots](screenshots/)
+- [System Health Check Script](scripts/health-check.sh)
+
+## Final Results
+
+- SSH, Apache, and firewalld active and enabled.
+- SELinux enforcing.
+- Persistent application storage configured.
+- Successful remote HTTP access.
+- HTTP status 200 OK.
+- Zero failed systemd services.
 
 ---
 
-**Author:** Jason LeGarreta  
-**Certification:** RHCSA  
-**Project Status:** Complete final system verification
+- **Author:** Jason LeGarreta
+- **Certification:** RHCSA
+- **Project Status:** Complete

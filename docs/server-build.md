@@ -197,22 +197,48 @@ Implemented secure remote administration and role-based administrative access.
 ![SSH Verification](../screenshots/05b-ssh-verification.png).  
 
 **Status: Complete** 
+
  
+## 8. Storage and LVM Configuration
+
+Configured dedicated application storage using
+Logical Volume Manager (LVM).
+
+### Configuration
+
+- Utilized the existing vgprojects volume group.
+- Created a 1 GB logical volume named lvapplication.
+- Formatted the logical volume with XFS.
+- Mounted the filesystem at /srv/appdata.
+- Configured persistent mounting using UUID in /etc/fstab.
+
+### Verification
+
+- Verified logical volume allocation using lvs.
+- Verified the active mount using findmnt.
+- Confirmed filesystem capacity and type using df -hT.
+- Verified the persistent mount configuration.
+
+### Screenshot Evidence
+
+![Storage Configuration](../screenshots/06-storage-configuration.png)
+
+**Status: Complete**
 
 
-## 8. Deployment Objectives
+## 9. Deployment Objectives
 
 - [x] Initial system assessment
 - [x] Hostname and network configuration
 - [x] Package and repository management
 - [x] User and group administration
 - [x] Administrative access configuration
-- [ ] Storage and persistent mount validation
+- [x] Storage and persistent mount validation
 - [ ] Apache web server deployment
 - [ ] Firewall and SELinux configuration
 - [ ] Service troubleshooting
 - [ ] Final system verification
 
-## 9. Project Status
+## 10. Project Status
 
 In Progress
